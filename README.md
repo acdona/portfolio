@@ -6,21 +6,23 @@ A. C. <b>Doná Dev FSPHP</b>
 </h1>
 <br>
 
-# Projeto acd-project-name 📱 💻 🖥️ 
+# Projeto Portfólio 📱 💻 🖥️ 
 
->Este projeto é um modelo
+>Este projeto é um portfólio para demonstrar meus trabalhos.
 
-Objetivo é a utilização do mesmo em outros projetos
+Objetivo é exibir para visitantes os projetos concluídos.
 
 ## Histórico de alterações
 
 ### 001 - Preparação do ambiente 
 
 - Criação dos arquivos
+    - .gitignore
     - index.html
     - README.md
-    - script.js
-    - style.css
+    - \assets
+      - script.js
+      - style.css
 
 ## Instalação
 
