@@ -14,15 +14,23 @@ Objetivo é exibir para visitantes os projetos concluídos.
 
 ## Histórico de alterações
 
-### 001 - Preparação do ambiente 
+### 001 - Preparação do ambiente parte 1
 
-- Criação dos arquivos
+- Criação dos arquivos (modelo no github)
     - .gitignore
     - index.html
     - README.md
     - \assets
       - script.js
       - style.css
+
+### 002 - Preparação do ambiente parte 2
+- Criação dos arquivos
+    - index.php
+    - criação da pasta storage/logs (para armazenar o log de erros)
+    - error.php (para debug)
+    - remoção arquivo index.html
+    - remoção da pasta assets e arquivos nela contidos
 
 ## Instalação
 

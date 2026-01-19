@@ -1,0 +1,4 @@
+[19-Jan-2026 12:45:36 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "teste" in C:\laragon\www\portfolio\index.php:7
+Stack trace:
+#0 {main}
+  thrown in C:\laragon\www\portfolio\index.php on line 7
